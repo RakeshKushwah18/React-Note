@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  color: white;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+/* .act{
+  gap: 2rem;
+} */
+.card {
+  width: 20rem;
+  
+  
+  border: 2px solid white;
+  text-align: center;
+}
+
+
+.man2{
+padding: 0 20px;
+  padding-top:20px;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .avail {
+    border: 1px solid transparent;
+    background: rgba(99, 252, 99, 0.871);
+    padding: 0px 7px;
+    border-radius: 20px;
+    opacity: 0.85;
+    font-weight: 500;
+    font-size: small;
+  }
+  h2 {
+    font-weight: 500;
+    font-size: medium;
+  }
+}
+.mid {
+  padding: 15px 0;
+  h1 {
+    font-weight: 700;
+    font-size: larger;
+  }
+  p {
+    opacity: 0.7;
+    font-weight: 500;
+    font-size: smaller;
+    margin: 6px 0;
+  }
+
+  h3 {
+    color: #67aeffed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-weight: 400;
+    font-size: small;
+  }
+}
+.botum{
+  gap:22px;
+  display: flex;
+  align-items: center;
+    /* justify-content: space-between; */
+    flex-direction: column;
+  .skills{
+    padding: 0 2px;
+    display: flex;
+    gap: 1rem;
+    /* justify-content: space-between; */
+    flex-direction: row;
+    h2{
+      border: 1px solid rgba(209, 209, 209, 0.513);
+      padding: 0 11px;
+      border-radius: 20px;
+      font-weight: 500;
+    font-size: small;
+    }
+    .num{
+     background-color:#67aefff5;
+    }
+  }
+  p{
+    opacity: .75;
+    /* padding: 17px 0; */
+    font-weight: 400;
+    font-size: small;
+    /* margin: 18  px 0; */
+  }
+  hr{
+    width: 50px;
+    font-weight: 900;
+    opacity: .7;
+  }
+  h3{
+    font-weight: 500;
+    font-size: small;
+  }
+
+}
+.i1 {
+  display: flex;
+  justify-content: center;
+
+}
